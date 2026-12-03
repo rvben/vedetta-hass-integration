@@ -89,6 +89,8 @@ media player.
 
 ## Development
 
+The test suite uses Python 3.14 and the current Home Assistant core package.
+
 ```sh
 make test   # run pytest
 make lint   # run ruff
