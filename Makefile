@@ -5,3 +5,8 @@ test:
 
 lint:
 	uv run --with ruff ruff check custom_components/
+
+.PHONY: check
+check:
+	uv lock --check
+	UV_LOCKED=1 $(MAKE) test
