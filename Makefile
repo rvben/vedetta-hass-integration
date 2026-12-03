@@ -10,3 +10,7 @@ lint:
 check:
 	uv lock --check
 	UV_LOCKED=1 $(MAKE) test
+
+.PHONY: prepare-dependency-ci
+prepare-dependency-ci:
+	pipx install --force uv==0.12.5
