@@ -6,10 +6,10 @@ requires-python = ">=3.12"
 [dependency-groups]
 test = [
     "homeassistant>=2026.11.0",
-    "paho-mqtt==2.1.0",
+    "paho-mqtt==2.2.0",
     "pytest>=8.0",
     "pytest-asyncio>=0.23",
-    "aiohttp>=3.9.0",
+    "aiohttp>=3.14.5",
     "PyTurboJPEG==1.8.3",
 ]
 
